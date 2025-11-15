@@ -1,4 +1,4 @@
-ESP32-S3 — HID Keyboard + USB Mass Storage Persistente (LittleFS)
+### ESP32-S3 — HID Keyboard + USB Mass Storage Persistente (LittleFS)
 
 Este proyecto convierte un ESP32-S3 en un dispositivo USB dual:
 ✔ Teclado HID (envía comandos automáticamente al presionar un botón)
